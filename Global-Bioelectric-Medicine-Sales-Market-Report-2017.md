@@ -1,4 +1,5 @@
 Geographically, this report split global into several key Regions, with sales (K Units), revenue (Million USD), market share and growth rate of Bioelectric Medicine for these regions, from 2012 to 2022 (forecast), covering
+
     United States
     China
     Europe
@@ -7,6 +8,7 @@ Geographically, this report split global into several key Regions, with sales (K
     India
 
 Global Bioelectric Medicine market competition by top manufacturers/players, with Bioelectric Medicine sales volume, Price (USD/Unit), revenue (Million USD) and market share for each manufacturer/player; the top players including
+
     Medtronic
     St. Jude Medical
     Boston Scientific Corporation
@@ -17,7 +19,9 @@ Global Bioelectric Medicine market competition by top manufacturers/players, wit
     Nevro
     Second Sight Medical Products
     Electrocore
+
 On the basis of product, this report displays the sales volume (K Units), revenue (Million USD), product price (USD/Unit), market share and growth rate of each type, primarily split into
+
     Implantable Cardioverter Defibrillators
     Cardiac Pacemakers
     Spinal Cord Stimulators
@@ -28,7 +32,9 @@ On the basis of product, this report displays the sales volume (K Units), revenu
     Sacral Nerve Stimulators
     Retinal Implants
     Other Electrical Stimulators
+
 On the basis on the end users/applications, this report focuses on the status and outlook for major applications/end users, sales volume, market share and growth rate of Bioelectric Medicine for each application, including
+
     Hospitals
     Research Institutes
     Individual Users
