@@ -3,6 +3,7 @@
 This report studies Bromine Chlorine Hydantoin in Global market, especially in North America, China, Europe, Southeast Asia, Japan and India, with production, revenue, consumption, import and export in these regions, from 2011 to 2015, and forecast to 2021.
 
 This report focuses on top manufacturers in global market, with production, price, revenue and market share for each manufacturer, covering
+
     ICL-IP
     Chemtura
     Lonza
@@ -14,14 +15,17 @@ This report focuses on top manufacturers in global market, with production, pric
     Xitai Chemical
 
 By types, the market can be split into
+
     Type I
     Type II
 
 By Application, the market can be split into
+
     Application 1
     Application 2
 
 By Regions, this report covers (we can add the regions/countries as you want)
+
     North America
     China
     Europe
