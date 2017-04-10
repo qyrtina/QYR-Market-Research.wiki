@@ -1,11 +1,13 @@
 In this report, the EMEA Bioprosthetic Valve market is valued at USD XX million in 2016 and is expected to reach USD XX million by the end of 2022, growing at a CAGR of XX% between 2016 and 2022.
 
 Geographically, this report split EMEA into Europe, the Middle East and Africa, With sales (K MT), revenue (Million USD), market share and growth rate of Bioprosthetic Valve for these regions, from 2012 to 2022 (forecast)
+
     Europe: Germany, France, UK, Russia, Italy and Benelux;
     Middle East: Saudi Arabia, Israel, UAE and Iran;
     Africa: South Africa, Nigeria, Egypt and Algeria.
 
 EMEA Bioprosthetic Valve market competition by top manufacturers/players, with Bioprosthetic Valve sales volume (K MT), price (USD/MT), revenue (Million USD) and market share for each manufacturer/player; the top players including
+
     Abbott
     Boston Scientific Corporation
     CryoLife
@@ -19,10 +21,12 @@ EMEA Bioprosthetic Valve market competition by top manufacturers/players, with B
     Sorin
 
 On the basis of product, this report displays the sales volume (K MT), revenue (Million USD), product price (USD/MT), market share and growth rate of each type, primarily split into
+
     Tissue Aortic Valve
     Tissue Mitral Valve
 
 On the basis on the end users/applications, this report focuses on the status and outlook for major applications/end users, sales volume (K MT), market share and growth rate of Bioprosthetic Valve for each application, including
+
     Hospitals
     Ambulatory Surgery Centres
 
