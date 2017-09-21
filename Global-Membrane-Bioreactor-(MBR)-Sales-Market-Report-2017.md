@@ -1,4 +1,4 @@
-The **[https://www.qyresearcheurope.com/goods-730792.html](https://www.qyresearcheurope.com/goods-730792.html)** is a professional and in-depth study on the current state of the Membrane Bioreactor (MBR) industry.
+The **Global Membrane Bioreactor (MBR) Sales Market Report 2017** is a professional and in-depth study on the current state of the Membrane Bioreactor (MBR) industry.
 
 Firstly, the report provides a basic overview of the industry including definitions, classifications, applications and industry chain structure. The Membrane Bioreactor (MBR) market analysis is provided for the international market including development history, competitive landscape analysis, and major regions’ development status.
 
